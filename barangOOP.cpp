@@ -30,3 +30,9 @@ int main()
     elektronik.kategori = "Elektronik";
     elektronik.tanggalProduksi = "23 maret 2024";
 
+    // Object kedua: barang non-elektronik
+    Barang nonElektronik;
+    nonElektronik.nama = "kasur";
+    nonElektronik.jumlah = 25;
+
+}
