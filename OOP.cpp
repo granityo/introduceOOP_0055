@@ -6,5 +6,5 @@ class mahasiswa
 {
     public: // askses modifer
      int nim;
+     string nama;
 }
-// nama repo : ParadigmaOOP_0055
