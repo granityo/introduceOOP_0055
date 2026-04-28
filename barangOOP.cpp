@@ -27,3 +27,6 @@ int main()
     Barang elektronik;
     elektronik.nama = "handphone";
     elektronik.jumlah = 10;
+    elektronik.kategori = "Elektronik";
+    elektronik.tanggalProduksi = "23 maret 2024";
+
