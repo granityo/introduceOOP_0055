@@ -9,3 +9,8 @@ public: //akses modifier
     int jumlah;
     string kategori;
     string tanggalProduksi;
+
+    void printData()
+    {
+        cout << "=== Spesifikasi Barang ===" << endl;
+        cout << "Nama Barang      : " << nama << endl;
