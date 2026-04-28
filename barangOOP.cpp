@@ -14,3 +14,4 @@ public: //akses modifier
     {
         cout << "=== Spesifikasi Barang ===" << endl;
         cout << "Nama Barang      : " << nama << endl;
+        cout << "Jumlah           : " << jumlah << endl;
