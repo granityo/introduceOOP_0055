@@ -7,4 +7,5 @@ class mahasiswa
     public: // askses modifer
      int nim;
      string nama;
+     float nilai;
 }
