@@ -34,5 +34,5 @@ int main()
     Barang nonElektronik;
     nonElektronik.nama = "kasur";
     nonElektronik.jumlah = 25;
-
-}
+    nonElektronik.kategori = "Furniture";
+    nonElektronik.tanggalProduksi = "25 Maret 2024";
