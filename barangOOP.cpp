@@ -17,3 +17,13 @@ public: //akses modifier
         cout << "Jumlah           : " << jumlah << endl;
         cout << "Kategori         : " << kategori << endl;
         cout << "Tanggal Produksi : " << tanggalProduksi << endl;
+        cout << "=========================" << endl;
+    }
+};
+
+int main()
+{
+    // Object pertama: barang elektronik
+    Barang elektronik;
+    elektronik.nama = "handphone";
+    elektronik.jumlah = 10;
