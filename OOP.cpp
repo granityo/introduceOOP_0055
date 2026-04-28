@@ -13,3 +13,10 @@ class mahasiswa
          cout <<"NIM = "<<nim<<endl;
          cout <<"Nama = "<<nama<<endl;
             cout <<"Nilai = "<<nilai<<endl;
+        }
+    };
+
+    int main()
+    {
+        mahasiswa mhs1;
+        mhs1.nim = 2024;
