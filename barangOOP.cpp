@@ -36,3 +36,8 @@ int main()
     nonElektronik.jumlah = 25;
     nonElektronik.kategori = "Furniture";
     nonElektronik.tanggalProduksi = "25 Maret 2024";
+
+    // Menampilkan data barang elektronik
+    cout << "\n>>> DATA BARANG ELEKTRONIK <<<" << endl;
+    elektronik.printData();
+
